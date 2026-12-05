@@ -35,3 +35,34 @@ This repository contains 13 Python programs based on Pandas and NumPy. The assig
 
 ## Conclusion
 Through this assignment, I gained practical knowledge of Pandas and NumPy and learned how to perform different data manipulation, aggregation, and text-processing operations using Python.
+
+# Flight Price Prediction – EDA & Feature Engineering
+
+## About
+
+This assignment focuses on Exploratory Data Analysis (EDA) and Feature Engineering using a Flight Price Prediction dataset. It involves analysing flight prices, identifying patterns, handling missing values, and transforming data into a suitable format.
+
+## Objectives
+
+- Understand and analyse the flight price dataset.
+- Identify missing values, duplicates, and outliers.
+- Perform exploratory data analysis using visualisations.
+- Extract useful features from date and time columns.
+- Convert stops and flight duration into numerical values.
+- Apply one-hot encoding to categorical features.
+- Prepare and save the cleaned dataset.
+
+## Tools and Technologies Used
+
+- **Programming Language:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- **Platform:** Jupyter Notebook
+
+## Files Included
+
+- `Flight_Price_EDA.ipynb` – Jupyter Notebook containing the analysis and feature engineering.
+- `flight_price_cleaned.csv` – Final cleaned and transformed dataset.
+
+## Conclusion
+
+Through this assignment, I gained practical experience in data cleaning, exploratory data analysis, visualisation, and feature engineering using Python.
